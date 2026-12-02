@@ -7,6 +7,7 @@
 open module com.microsoft.gctoolkit.integration {
 
     requires com.microsoft.gctoolkit.api;
+    requires com.microsoft.gctoolkit.vertx;
     requires java.logging;
 
     exports com.microsoft.gctoolkit.integration.aggregation to

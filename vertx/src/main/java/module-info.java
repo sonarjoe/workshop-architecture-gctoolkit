@@ -10,6 +10,10 @@ module com.microsoft.gctoolkit.vertx {
     requires io.vertx.core;
     requires java.logging;
 
+    // A qualified export grants the JVM's permission. It says nothing about whether the
+    // architecture allows the dependency.
+    exports com.microsoft.gctoolkit.vertx.internal.util.concurrent to
+            com.microsoft.gctoolkit.integration;
     provides com.microsoft.gctoolkit.message.DataSourceChannel with com.microsoft.gctoolkit.vertx.VertxDataSourceChannel;
     provides com.microsoft.gctoolkit.message.JVMEventChannel with com.microsoft.gctoolkit.vertx.VertxJVMEventChannel;
 
