@@ -131,3 +131,7 @@ this size. Be ready to say that most of the work is deciding what you mean, not 
 Interfaces and visibility, directives, tangles and other structural flaws, or anything at
 package level. It is deliberately the smallest honest demo: one rule, one violation, one
 fix. Reach for a different one if the conversation goes deeper.
+
+Interfaces and visibility, applied through an organization-wide pattern, are covered
+separately in [`ENTERPRISE-PATTERN.md`](ENTERPRISE-PATTERN.md) (branch
+`demo-vertx-internal-leak`).
